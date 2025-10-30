@@ -1,0 +1,112 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #17202A;
+    color: #EAECEE;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #2980B9;
+    padding: 0; 
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.container {
+    width: 80%;
+    max-width: 800px;
+    margin: 40px auto;
+    background-color: #212F3D;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(52, 152, 219, 0.3);
+}
+
+h1, h2 {
+    color: #3498DB;
+}
+
+.messages {
+    list-style: none;
+    padding: 15px;
+    background-color: #27AE60;
+    color: white;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+form p {
+    margin-bottom: 15px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input, form select {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 5px;
+    border: 1px solid #34495E;
+    background-color: #34495E;
+    color: white;
+}
+
+button[type="submit"] {
+    background-color: #3498DB;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: #2980B9;
+}
+
+a {
+    color: #3498DB;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+header .header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px 0;
+}
+
+.logo {
+    height: 60px;
+    width: auto;
+}
+
+header h1 {
+    color: white; 
+    margin: 0;
+    font-size: 2.2em;
+}
+
+.gif-agradecimiento {
+    max-width: 100%; 
+    height: auto; 
+    
+
+    display: block; 
+    margin: 40px auto 10px auto; 
+    
+    border-radius: 8px; 
+    box-shadow: 0 0 15px rgba(52, 152, 219, 0.6);
+}

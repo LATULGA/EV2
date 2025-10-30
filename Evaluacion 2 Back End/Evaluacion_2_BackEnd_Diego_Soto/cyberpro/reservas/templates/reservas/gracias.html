@@ -1,0 +1,27 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Reserva Exitosa - Cyber PRO</title>
+    <link rel="stylesheet" href="{% static 'reservas/style.css' %}">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="{% static 'reservas/logo_cyberpro.png' %}" alt="Logo Cyber PRO" class="logo">
+            
+            <h1>Reserva tu PC!</h1>
+        </div>
+    </header>
+        <main class="container">
+        <h2>¡Reserva Exitosa!</h2>
+        <p>Tu reserva ha sido registrada con éxito.</p>
+        <p>Revisa tu correo electrónico para los detalles y la confirmación.</p>
+        
+        <p><a href="{% url 'crear_reserva' %}">Volver al formulario de reserva</a></p>
+        
+        <img src="{% static 'reservas/gracias.gif' %}" alt="Configuración PC Gamer" class="gif-agradecimiento">
+    </main>
+</body>
+</html>

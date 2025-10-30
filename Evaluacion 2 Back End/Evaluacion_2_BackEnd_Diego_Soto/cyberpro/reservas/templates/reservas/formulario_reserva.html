@@ -1,0 +1,36 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Reserva tu PC Gamer</title>
+    <link rel="stylesheet" href="{% static 'reservas/style.css' %}">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="{% static 'reservas/logo_cyberpro.png' %}" alt="Logo Cyber PRO" class="logo">
+            
+            <h1>Reserva tu PC!</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        {% if messages %}
+            <ul class="messages">
+                {% for message in messages %}
+                    <li class="{{ message.tags }}">{{ message }}</li>
+                {% endfor %}
+            </ul>
+        {% endif %}
+
+        <h2>Formulario de Reserva</h2>
+        <form method="post">
+            {% csrf_token %} 
+            {{ form.as_p }} 
+
+            <button type="submit">Confirmar Reserva</button>
+        </form>
+    </main>
+</body>
+</html>
